@@ -89,3 +89,4 @@ class DealMemberRead(ORMModel):
     member_role: DealMemberRole
     added_at: datetime
     user: UserBrief
+
